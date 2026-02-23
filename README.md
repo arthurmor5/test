@@ -1,2 +1,1 @@
-# git-practice
-note:first feature branch
+# git-practice (main change)
